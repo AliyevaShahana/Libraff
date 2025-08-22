@@ -1,0 +1,137 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Libraff</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="../css/output.css" rel="stylesheet">
+  <script defer type="module" src="../js/main.js"></script>
+</head>
+<body class="px-3 sm:px-0">
+
+  <header class="max-w-[1200px] mx-auto py-9  ">
+    <div class="flex justify-between items-center pb-5 sm:pb-0">
+      <div class="flex items-center gap-3">
+        <div class="block sm:hidden cursor-pointer "><i class="text-[18px] fa-bars fa-solid"></i></div>
+        <a class="block w-28 sm:w-40 shrink-0" href="index.html"><img class="w-full h-auto" src="../img/image.png" alt=""></a>
+      </div>
+      <div class="hidden sm:flex gap-5 ">
+       <div class="">
+        <div id="kataloqBtn" class="relative z-10 bg-myred flex gap-1 rounded-3xl p-2 px-6 cursor-pointer ">  
+          <svg class="kataloqSvg" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#fff"><path d="M120-520v-320h320v320H120Zm0 400v-320h320v320H120Zm400-400v-320h320v320H520Zm0 400v-320h320v320H520ZM200-600h160v-160H200v160Zm400 0h160v-160H600v160Zm0 400h160v-160H600v160Zm-400 0h160v-160H200v160Zm400-400Zm0 240Zm-240 0Zm0-240Z"/></svg>
+        
+          <p class="text-white font-semibold ">Kataloq</p>
+        </div>
+
+        <div class="kataloq hidden fixed inset-0 bg-black/50 z-9 ">
+          <div class="kataloqBox bg-white  w-[95vw] h-[80vh]  rounded-2xl  absolute top-[50%] left-[50%] translate-x-[-50%_-40%] grid grid-cols-[300px_300px_auto]">
+            <div class="first text-sm py-3 ">
+              <!-- <div class="flex justify-between items-center group cursor-pointer  text-gray-800">
+                <p class="group-hover:text-myred">Kitablar</p>
+                <i class="fa-solid fa-angle-right text-gray-400 group-hover:text-myred"></i>
+              </div> -->
+             
+            </div>
+            <div class="second text-sm py-3   bg-gray-100">
+               <!-- <div class="flex justify-between items-center group cursor-pointer px-5 py-2 hover:bg-white text-gray-800">
+                <p class="group-hover:text-myred">bedii</p>
+                <i class="fa-solid fa-angle-right text-gray-400 group-hover:text-myred"></i>
+              </div>
+               <div class="flex justify-between items-center group cursor-pointer px-5 py-2 hover:bg-white text-gray-800">
+                <p class="group-hover:text-myred">qeyri-bedii</p>
+                <i class="fa-solid fa-angle-right text-gray-400 group-hover:text-myred"></i>
+              </div> -->
+            </div>
+            <div class="third  text-sm  grid grid-cols-3 h-[100px] gap-3 p-3">
+              <!-- <div class="flex justify-between items-center group cursor-pointer m text-gray-800">
+                <p class="group-hover:text-myred">Kitablar</p>
+              </div> -->
+            </div>
+          </div>
+        </div>
+
+       </div>
+        <div class="relative ">
+          <input class="outline-0 hover:shadow-[0px_0px_5px_rgba(0,0,0,0.3)] focus:shadow-[0px_0px_3px_rgba(0,0,0,0.3)]  w-[500px] border-2 border-gray-300 bg-gray-50 rounded-3xl p-2 px-4 placeholder:text-black text-sm" type="text" placeholder="Növbəti kitabınızı axtarın">
+          <svg class="absolute top-2   right-3 font-thin  " xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg>
+        </div>
+      </div>
+      <div class="flex items-center gap-5">
+        <div class="cursor-pointer hidden sm:block">
+          <div class="flex items-center">
+            <span>AZ</span> 
+             <i class="text-[12px] fa-solid fa-angle-down"></i>
+          </div>
+        </div>
+        <div class="flex items-center sm:bg-gray-100 sm:p-2 sm:px-4 rounded-3xl cursor-pointer ">
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M234-276q51-39 114-61.5T480-360q69 0 132 22.5T726-276q35-41 54.5-93T800-480q0-133-93.5-226.5T480-800q-133 0-226.5 93.5T160-480q0 59 19.5 111t54.5 93Zm246-164q-59 0-99.5-40.5T340-580q0-59 40.5-99.5T480-720q59 0 99.5 40.5T620-580q0 59-40.5 99.5T480-440Zm0 360q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q53 0 100-15.5t86-44.5q-39-29-86-44.5T480-280q-53 0-100 15.5T294-220q39 29 86 44.5T480-160Zm0-360q26 0 43-17t17-43q0-26-17-43t-43-17q-26 0-43 17t-17 43q0 26 17 43t43 17Zm0-60Zm0 360Z"/></svg>
+          <div class=" hidden sm:flex items-center ">
+            <p  class="font-semibold ">Hesabim</p>
+            <i class="text-[12px] fa-solid fa-angle-down "></i>
+          </div>
+        </div>
+        <div class="relative">
+         <svg class="cursor-pointer " xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#1f1f1f"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/>        </svg>
+         <span class="absolute bg-myred text-white rounded-3xl w-[18px] h-[18px] text-[12px] flex justify-center items-center top-[-5px] right-[-7px] border border-white">1</span>
+        </div> 
+        <div class="relative">
+          <svg class="cursor-pointer " xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#1f1f1f"><path d="M240-80q-33 0-56.5-23.5T160-160v-480q0-33 23.5-56.5T240-720h80q0-66 47-113t113-47q66 0 113 47t47 113h80q33 0 56.5 23.5T800-640v480q0 33-23.5 56.5T720-80H240Zm0-80h480v-480h-80v80q0 17-11.5 28.5T600-520q-17 0-28.5-11.5T560-560v-80H400v80q0 17-11.5 28.5T360-520q-17 0-28.5-11.5T320-560v-80h-80v480Zm160-560h160q0-33-23.5-56.5T480-800q-33 0-56.5 23.5T400-720ZM240-160v-480 480Z"/></svg>
+          <span class="absolute bg-myred text-white rounded-3xl w-[18px] h-[18px] text-[12px] flex justify-center items-center top-[-5px] right-[-7px] border border-white">1</span>
+
+        </div>
+      </div>
+    </div>
+     <div class="relative sm:hidden w-full sm:w-[500px]">
+          <input class="outline-0 hover:shadow-[0px_0px_5px_rgba(0,0,0,0.3)] focus:shadow-[0px_0px_3px_rgba(0,0,0,0.3)]  w-full border-2 border-gray-300 bg-gray-50 rounded-3xl p-2 px-4 placeholder:text-black text-sm" type="text" placeholder="Növbəti kitabınızı axtarın">
+          <svg class="absolute  top-2 right-3 font-thin  " xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg>
+     </div>
+  </header>
+
+    <section>
+      <div class="first"></div>
+      <div class="second"></div>
+      <div class="third"></div>
+    </section>
+
+  <section class="hidden sm:flex justify-between max-w-[1200px] mx-auto ">
+    <div class=" flex gap-5 font-semibold">
+      <a>Bestseller-iyul</a>
+      <a>Endirimlər</a>
+      <a href="author.html">Müəlliflər</a>
+      <a>Klasiklər</a>
+    </div>
+    <div class="flex gap-5 text-gray-600">
+      <a>Ödəniş və çatdırılma</a>
+      <a>Loyallıq Kartı</a>
+      <a>FAQ</a>
+      <a>Əlaqə</a>
+    </div>
+  </section>
+
+  <section  class="max-w-[1200px] mx-auto  ">
+    <h1 class="text-2xl sm:text-3xl py-4  ">Bugünün seçimləri</h1>
+    <div class="flex gap-5">
+      <span class="underlineLang cursor-pointer border-b-3 py-1 border-myred ">Azərbaycan</span>
+      <span class="underlineLang  cursor-pointer text-gray-500 hover:text-black  hover:border-b-3 py-1 hover:border-gray-300">Rusca</span>
+      <span class="underlineLang cursor-pointer text-gray-500 hover:text-black  hover:border-b-3 py-1 hover:border-gray-300">Türkcə</span>
+    </div>
+    <div class="cards py-3 grid grid-cols-2 sm:grid-cols-5  ">
+      <!-- <div class="rounded-2xl space-y-3 p-2 group hover:shadow-[0px_0px_10px_rgba(0,0,0,0.3)] transition-all  ">
+        <div class="relative cursor-pointer">
+          <img class="h-[350px] object-center object-cover rounded-2xl" src="https://www.libraff.az/images/thumbnails/400/600/from_1c/b410081e-504f-11eb-a4d2-503eaa128442_1.jpg.webp" alt="">
+          <div class=" hidden absolute top-3 right-3 group-hover:block"><i class="text-white fa-solid fa-heart "></i></div>
+        </div>
+        <h1 class="cursor-pointer">Bana Mutluluktan Bahset</h1>
+        <div class="pb-13  ">
+           <span class="font-semibold text-xl">11.12 ₼</span>
+           <span class="line-through text-gray-500 ">13.90 ₼</span>
+        </div>
+      </div> -->
+      
+    </div>
+
+  </section>
+  
+</body>
+</html>
